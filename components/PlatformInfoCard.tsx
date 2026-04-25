@@ -1,4 +1,4 @@
-import { Platform, StyleSheet, View } from 'react-native';
+import { Platform, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Card } from '@/components/Card';
@@ -7,7 +7,6 @@ import { Colors } from '@/constants/Colors';
 import { Spacing } from '@/constants/Spacing';
 import { Typography } from '@/constants/Typography';
 import { useScreenDimensions } from '@/hooks/useScreenDimensions';
-import { Text } from 'react-native';
 
 export function PlatformInfoCard() {
   const insets = useSafeAreaInsets();
