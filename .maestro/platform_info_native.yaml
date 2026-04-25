@@ -1,0 +1,14 @@
+appId: com.jimzim.hybridsmokev3
+name: platform_info_native
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Platform Readout"
+- assertVisible:
+    id: "platform-os"
+- assertVisible:
+    id: "platform-version"
+- assertVisible:
+    id: "platform-screen"
+- assertVisible:
+    id: "platform-insets"

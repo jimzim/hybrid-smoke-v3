@@ -1,0 +1,29 @@
+appId: com.jimzim.hybridsmokev3
+name: counter_increment_decrement
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "counter-value"
+- assertVisible: "0"
+# Increment 3 times
+- tapOn:
+    id: "counter-plus"
+- tapOn:
+    id: "counter-plus"
+- tapOn:
+    id: "counter-plus"
+- assertVisible: "3"
+# Decrement once
+- tapOn:
+    id: "counter-minus"
+- assertVisible: "2"
+# Reset
+- assertVisible:
+    id: "counter-reset"
+- tapOn:
+    id: "counter-reset"
+- assertVisible: "0"
+# Reset button hides at 0
+- assertNotVisible:
+    id: "counter-reset"

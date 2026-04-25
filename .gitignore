@@ -39,3 +39,24 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# build outputs
+build/
+.tamagui/
+.next/
+
+# Vercel
+.vercel
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Maestro
+.maestro-output/
+
+# Auto-task harness internal state (not part of project source)
+.manifest/
+prompts/
+/tmp/
